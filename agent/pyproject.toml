@@ -1,0 +1,14 @@
+[project]
+name = "sales-voice-agent"
+version = "0.1.0"
+description = "Worker de voz del agente de ventas (LiveKit Agents)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "livekit-agents>=1.5",
+    "livekit-plugins-google>=1.0",
+    "livekit-plugins-silero>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+python-preference = "only-managed"
